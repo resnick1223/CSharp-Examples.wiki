@@ -1,1 +1,7 @@
-Welcome to the CSharp-Examples wiki!
+本wiki會放置關於C#相關參考資源，將包含以下幾個方向：
+
+相關參考書籍
+相關參考網站
+分類參考網頁
+常用套件彙整
+常用小技巧分享
